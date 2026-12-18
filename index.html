@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flashcard Kanji Bab 36–44 · Minna no Nihongo II</title>
+<meta name="description" content="Flashcard kanji Minna no Nihongo II Kanji, Bab 36–44, dengan bacaan, arti bahasa Indonesia, dan contoh frasa.">
+<meta name="theme-color" content="#b5362b">
+<meta property="og:title" content="Flashcard Kanji Bab 36–44">
+<meta property="og:description" content="Belajar cepat kanji Minna no Nihongo II Bab 36–44.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B8%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:#f6f5f1;--c:#fff;--t:#1c1c1c;--m:#666;--a:#b5362b;--l:#ddd}
+@media(prefers-color-scheme:dark){:root{--bg:#161616;--c:#222;--t:#eee;--m:#aaa;--a:#ff8a7a;--l:#383838}}
+body{margin:0 auto;max-width:600px;padding:12px;background:var(--bg);color:var(--t);font-family:system-ui,sans-serif}
+button,select{font:inherit;padding:9px 12px;border:1px solid var(--l);border-radius:8px;background:var(--c);color:var(--t)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.row>*{flex:1}
+#card{background:var(--c);border:1px solid var(--l);border-radius:16px;min-height:260px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px;cursor:pointer}
+#k{font-size:3rem}#r{font-size:1.7rem;color:var(--a)}.m{color:var(--m)}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid var(--l);padding:7px 4px;vertical-align:top}
+</style></head><body>
+<h2>Kanji Bab 36–44</h2>
+<div class="row"><select id="u"></select><select id="d"><option value="0">Kanji → baca & arti</option><option value="1">Arti → kanji</option></select></div>
+<div class="row"><button id="mix">Acak</button><button id="list">Lihat ringkasan</button></div>
+<div id="study"><p class="m" id="n"></p><div id="card"></div>
+<div class="row"><button id="no">Belum hafal</button><button id="yes">Sudah hafal</button></div></div>
+<table id="t" hidden></table>
+<script>
+// kata|bacaan|arti|contoh ; awalan * = daftar B
+const D={
+36:`工場|こうじょう|pabrik|町の工場
+日記|にっき|buku harian|日記を書きます
+耳|みみ|telinga|犬の耳
+歯|は|gigi|歯を磨きます
+歯医者|はいしゃ|dokter gigi|歯医者へ行きます
+野菜|やさい|sayur|新しい野菜
+低い|ひくい|rendah, pendek|背が低い
+太い|ふとい|tebal, besar (diameter)|太い枝
+弱い|よわい|lemah|体が弱いです
+若い|わかい|muda|若い先生
+特別な|とくべつな|khusus, spesial|特別な料理
+太る|ふとる|menjadi gemuk|少し太りました
+打つ|うつ|memukul, mengetik|ワープロを打ちます
+過ぎる|すぎる|lewat|5時を過ぎます
+違う|ちがう|berbeda, salah|サイズが違います
+必ず|かならず|pasti|必ず行きます
+*水泳|すいえい|renang
+*気持ち|きもち|perasaan
+*慣れる|なれる|terbiasa`,
+37:`米|こめ|beras|米を洗います
+寺|てら|kuil Buddha|古いお寺
+船|ふね|kapal|船に乗ります
+機械|きかい|mesin|新しい機械
+呼ぶ|よぶ|memanggil|母に呼ばれました
+頼む|たのむ|meminta tolong|仕事を頼みます
+注意する|ちゅういする|memperingatkan, berhati-hati|車に注意します
+招待する|しょうたいする|mengundang|友達をうちに招待します
+輸出する|ゆしゅつする|mengekspor|米を輸出します
+*消す|けす|mematikan, menghapus
+*起こす|おこす|membangunkan
+*行う|おこなう|mengadakan
+*利用する|りようする|memanfaatkan`,
+38:`枝|えだ|ranting, dahan|木の枝
+海岸|かいがん|pantai|きれいな海岸
+卵|たまご|telur|卵を買います
+橋|はし|jembatan|長い橋
+～冊|さつ|satuan buku|本を2冊借ります
+～製|せい|buatan ～|日本製
+無理な|むりな|mustahil, memaksakan diri|無理をします
+難しい|むずかしい|sulit|難しい問題
+易しい|やさしい|mudah|易しい日本語
+散歩する|さんぽする|jalan-jalan santai|公園へ散歩に行きます
+育てる|そだてる|membesarkan, merawat|花を育てます
+亡くなる|なくなる|meninggal (halus)|父が亡くなりました
+*赤ちゃん|あかちゃん|bayi
+*研究室|けんきゅうしつ|ruang penelitian
+*小さな|ちいさな|kecil
+*大きな|おおきな|besar
+*大変な|たいへんな|berat, repot
+*入院する|にゅういんする|rawat inap
+*運ぶ|はこぶ|mengangkut`,
+39:`地震|じしん|gempa bumi|地震がありました
+狭い|せまい|sempit|狭い部屋
+～代|だい|biaya ～|電気代
+恥ずかしい|はずかしい|malu|恥ずかしい経験
+困る|こまる|kesulitan, bingung|困っています
+死ぬ|しぬ|mati|犬が死にました
+心配する|しんぱいする|khawatir|家族のことを心配します
+倒れる|たおれる|roboh, tumbang|木が倒れました
+並ぶ|ならぶ|berbaris (sendiri)|人が並んでいます
+並べる|ならべる|menjajarkan (sesuatu)|いすを並べます
+大勢|おおぜい|banyak orang|友達が大勢います
+途中で|とちゅうで|di tengah jalan|帰る途中で
+*安心する|あんしんする|merasa lega
+*火事|かじ|kebakaran
+*汚い|きたない|kotor
+*答える|こたえる|menjawab
+*台風|たいふう|topan
+*通る|とおる|lewat, melalui`,
+40:`都合|つごう|waktu/keadaan (bisa/tidaknya)|都合が悪いです
+表|おもて|bagian depan|紙の表
+返事|へんじ|balasan, jawaban|返事を書きます
+次|つぎ|berikutnya|次の電車
+～個|こ|satuan benda kecil|りんごを5個
+危険な|きけんな|berbahaya|危険な道
+危ない|あぶない|berbahaya, awas|危ない所
+必要な|ひつような|perlu|車が必要です
+合う|あう|cocok, pas|サイズが合います
+間に合う|まにあう|sempat, keburu|飛行機に間に合います
+要る|いる|memerlukan|ビザが要ります
+返す|かえす|mengembalikan|本を返します
+決める|きめる|memutuskan|予定を決めます
+込む|こむ|penuh sesak|道が込んでいます
+出発する|しゅっぱつする|berangkat|8時に出発します
+調べる|しらべる|memeriksa, mencari tahu|地図を調べます
+初めに|はじめに|pertama-tama|初めに、野菜を切ります
+初めて|はじめて|untuk pertama kali|初めて日本へ来ました
+*～以下|いか|～ ke bawah
+*～以上|いじょう|～ ke atas
+*～会|かい|acara/pertemuan ～
+*～本|ほん・ぼん・ぽん|satuan benda panjang`,
+41:`お祝い|おいわい|ucapan/hadiah selamat|入学のお祝い
+お菓子|おかし|kue, camilan|日本のお菓子
+お見舞い|おみまい|menjenguk orang sakit|お見舞いに行きます
+お土産|おみやげ|oleh-oleh|旅行のお土産
+果物|くだもの|buah|果物を買います
+靴|くつ|sepatu|靴をはきます
+靴下|くつした|kaus kaki|白い靴下
+宿題|しゅくだい|PR|宿題をします
+祖父|そふ|kakek (sendiri)|祖父の写真
+祖母|そぼ|nenek (sendiri)|祖母の着物
+手袋|てぶくろ|sarung tangan|手袋をします
+文法|ぶんぽう|tata bahasa|日本語の文法
+取る|とる|mengambil|はさみを取ってください
+取り替える|とりかえる|mengganti, menukar|靴を取り替えます
+*発音|はつおん|pelafalan`,
+42:`石|いし|batu|きれいな石
+経済|けいざい|ekonomi|経済問題
+政治|せいじ|politik|政治の話
+文化|ぶんか|budaya|中国の文化
+法律|ほうりつ|hukum, undang-undang|日本の法律
+国際～|こくさい|internasional|国際電話
+厚い|あつい|tebal|厚い本
+薄い|うすい|tipis|薄い紙
+包む|つつむ|membungkus|プレゼントを包みます
+沸かす|わかす|merebus, memanaskan air|お湯を沸かします
+*教育|きょういく|pendidikan
+*社会|しゃかい|masyarakat
+*～家|か|ahli/pelaku ～ (小説家)`,
+43:`切符|きっぷ|tiket|電車の切符
+～枚|まい|satuan benda tipis|シャツを2枚
+暑い|あつい|panas (cuaca)|暑い日
+寒い|さむい|dingin (cuaca)|寒い国
+暖かい|あたたかい|hangat|暖かい部屋
+涼しい|すずしい|sejuk|涼しい風
+咲く|さく|mekar|花が咲きます
+払う|はらう|membayar|お金を払います
+増える|ふえる|bertambah|車が増えます
+迎える|むかえる|menjemput, menyambut|友達を迎えに行きます
+*火|ひ|api
+*変な|へんな|aneh
+*上がる|あがる|naik
+*下がる|さがる|turun
+*落ちる|おちる|jatuh`,
+44:`頭|あたま|kepala|頭が痛いです
+顔|かお|wajah|かわいい顔
+髪|かみ|rambut|長い髪
+～倍|ばい|～ kali lipat|2倍
+理由|りゆう|alasan|遅れた理由
+押し入れ|おしいれ|lemari dinding|押し入れに入れます
+痛い|いたい|sakit|おなかが痛いです
+静かな|しずかな|tenang, sepi|静かな部屋
+押す|おす|menekan, mendorong|スイッチを押します
+泣く|なく|menangis|子どもが泣きます
+笑う|わらう|tertawa|赤ちゃんが笑います
+*空気|くうき|udara
+*細かい|こまかい|kecil-kecil, rinci
+*安全な|あんぜんな|aman`};
+const all=Object.entries(D).flatMap(([u,s])=>s.split('\n').map(l=>{const b=l[0]=='*',[k,r,m,c]=l.slice(b?1:0).split('|');return{u,k,r,m,c,b}}));
+const $=i=>document.getElementById(i);let q=[],total=0,open=false;
+$('u').innerHTML='<option value="">Semua bab</option>'+Object.keys(D).map(u=>`<option value="${u}">Bab ${u}</option>`).join('');
+const pick=()=>all.filter(x=>!$('u').value||x.u==$('u').value);
+function show(){const x=q[0];if(!x){$('n').textContent='';$('card').innerHTML='<div id="r">Selesai! 🎉 頑張って！</div><p class="m">Ketuk untuk mengulang</p>';return}
+$('n').textContent=`Sisa ${q.length} dari ${total} · Bab ${x.u}${x.b?' (daftar B)':''}`;
+const back=$('d').value=='1';
+$('card').innerHTML=(back?`<div id="r">${x.m}</div>`:`<div id="k">${x.k}</div>`)+(open?(back?`<div id="k">${x.k}</div>`:'')+`<div id="r">${x.r}</div>`+(back?'':`<p>${x.m}</p>`)+`<p class="m">${x.c||''}</p>`:'<p class="m">Ketuk untuk lihat jawaban</p>')}
+function reset(){q=pick();total=q.length;open=false;show();$('t').innerHTML=pick().map(x=>`<tr><td>${x.u}</td><td><b>${x.k}</b><br>${x.r}</td><td>${x.m}<br><span class="m">${x.c||''}</span></td></tr>`).join('')}
+$('u').onchange=reset;$('d').onchange=()=>{open=false;show()};
+$('card').onclick=()=>{if(!q.length)return reset();open=!open;show()};
+$('mix').onclick=()=>{for(let i=q.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[q[i],q[j]]=[q[j],q[i]]}open=false;show()};
+$('yes').onclick=()=>{q.shift();open=false;show()};
+$('no').onclick=()=>{const x=q.shift();if(x)q.splice(Math.min(5,q.length),0,x);open=false;show()};
+$('list').onclick=()=>{const l=$('t').hidden;$('t').hidden=!l;$('study').hidden=l;$('list').textContent=l?'Kembali ke flashcard':'Lihat ringkasan'};
+reset();
+</script></body></html>
